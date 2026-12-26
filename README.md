@@ -57,15 +57,6 @@
 
 ## 🚀 Featured Projects
 
-### 🧭 PathFinder AI: AI-Powered Career & Life Guidance Companion
-*Google Cloud Gen AI Academy APAC Cohort 2 (Hackathon Project)*
-
-An AI career guidance agent for rural Indian students (ages 12–22) who have no access to counsellors. It generates goal-directed roadmaps and helps students discover goals through a 6-question assessment, with **Telugu + English** bilingual support.
-
-- 4 ADK tools orchestrated via **Gemini 2.5 Flash** on Vertex AI
-- Deployed live on **Cloud Run**, with **Firestore** for progress storage
-
-**Tech:** `Python` `Flask` `Google ADK` `Gemini 2.5 Flash` `Vertex AI` `Cloud Run` `Firestore` `Cloud Storage`
 
 ### 🔬 LatentPolyp: AI-Powered Colonic Polyp Detection System
 
@@ -76,6 +67,17 @@ An end-to-end diagnostic system to assist colonoscopy and early cancer screening
 - RESTful APIs for model inference, MySQL for full CRUD on doctor and patient records, responsive Flask web UI
 
 **Tech:** `Python` `PyTorch` `Flask` `MySQL` `RESTful APIs` `HTML5` `CSS3`
+
+
+### 🧭 PathFinder AI: AI-Powered Career & Life Guidance Companion
+*Google Cloud Gen AI Academy APAC Cohort 2 (Hackathon Project)*
+
+An AI career guidance agent for rural Indian students (ages 12–22) who have no access to counsellors. It generates goal-directed roadmaps and helps students discover goals through a 6-question assessment, with **Telugu + English** bilingual support.
+
+- 4 ADK tools orchestrated via **Gemini 2.5 Flash** on Vertex AI
+- Deployed live on **Cloud Run**, with **Firestore** for progress storage
+
+**Tech:** `Python` `Flask` `Google ADK` `Gemini 2.5 Flash` `Vertex AI` `Cloud Run` `Firestore` `Cloud Storage`
 
 ---
 
@@ -93,8 +95,8 @@ An end-to-end diagnostic system to assist colonoscopy and early cancer screening
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=PavanReddy-924&show_icons=true&theme=tokyonight&hide_border=true"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PavanReddy-924&layout=compact&theme=tokyonight&hide_border=true"/>
+  <img height="170" src="./profile/stats.svg"/>
+  <img height="170" src="./profile/top-langs.svg"/>
 </p>
 
 ---
